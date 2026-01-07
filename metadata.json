@@ -1,0 +1,8 @@
+{
+  "name": "LiveStream Trainer",
+  "description": "A Douyin-style live stream simulator for streamer training. It uses microphone input to listen to your speech and Gemini 3 Flash to generate realistic, real-time audience interaction and danmaku.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
